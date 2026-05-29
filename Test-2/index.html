@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ดูดวงออนไลน์ - เปิดไพ่ทาโร่ ถามคำถามกับลูกแก้ววิเศษ พยากรณ์ชะตาชีวิต ความรัก การเงิน การงาน">
+  <title>ดูดวงออนไลน์ — เปิดไพ่ทาโร่ พยากรณ์ชะตา</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Noto+Sans+Thai:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ============ PARTICLES CANVAS ============ -->
+  <canvas id="particlesCanvas"></canvas>
+
+  <!-- ============ MAIN SCENE ============ -->
+  <main class="scene" id="scene">
+
+    <!-- Background -->
+    <div class="scene-bg">
+      <img src="images/background.png" alt="Mystical fortune room" id="sceneBg">
+    </div>
+
+    <!-- Floating magical orbs -->
+    <div class="floating-orbs">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+      <div class="orb orb-4"></div>
+      <div class="orb orb-5"></div>
+      <div class="orb orb-6"></div>
+    </div>
+
+    <!-- Crystal ball glow overlay -->
+    <div class="crystal-glow" id="crystalGlow"></div>
+
+    <!-- Content Overlay -->
+    <div class="content-overlay">
+
+      <!-- Title Section -->
+      <div class="title-section" id="titleSection">
+        <h1 class="main-title">
+          <span class="title-line" data-delay="0">คุณอยากถามเรื่องอะไร ?</span>
+        </h1>
+        <p class="subtitle">
+          <span class="subtitle-line" data-delay="200">เลือกหัวข้อหรือพิมพ์คำถามที่คุณอยากรู้ในตอนนี้</span><br>
+          <span class="subtitle-line" data-delay="400">หรือคุณจะข้ามขั้นตอนนี้ไปก่อนก็ได้</span>
+        </p>
+      </div>
+
+      <!-- Question Input Area -->
+      <div class="question-area" id="questionArea">
+        <div class="glass-input-container">
+          <div class="glass-border-glow"></div>
+          <div class="corner-decoration corner-bottom-left"></div>
+          <div class="corner-decoration corner-bottom-right"></div>
+          <div class="glass-input-inner">
+            <textarea id="questionInput" placeholder="พิมพ์คำถามของคุณ... (ไม่บังคับ)" rows="4"></textarea>
+          </div>
+        </div>
+      </div>
+
+      <!-- Topic Tags -->
+      <div class="topic-tags" id="topicTags">
+        <button class="topic-tag" data-topic="ความรัก">
+          <span class="tag-icon"></span>
+          <span>ความรัก</span>
+        </button>
+        <button class="topic-tag" data-topic="การเงิน">
+          <span class="tag-icon"></span>
+          <span>การเงิน</span>
+        </button>
+        <button class="topic-tag" data-topic="การงาน">
+          <span class="tag-icon"></span>
+          <span>การงาน</span>
+        </button>
+        <button class="topic-tag" data-topic="สุขภาพ">
+          <span class="tag-icon"></span>
+          <span>สุขภาพ</span>
+        </button>
+        <button class="topic-tag" data-topic="การเรียน">
+          <span class="tag-icon"></span>
+          <span>การเรียน</span>
+        </button>
+        <button class="topic-tag" data-topic="ครอบครัว">
+          <span class="tag-icon"></span>
+          <span>ครอบครัว</span>
+        </button>
+        <button class="topic-tag" data-topic="โชคลาภ">
+          <span class="tag-icon"></span>
+          <span>โชคลาภ</span>
+        </button>
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="action-buttons" id="actionButtons">
+        <button class="btn-action btn-primary-action" id="btnStart">
+          <span class="btn-ornament left"></span>
+          <span class="btn-text">เริ่มเลือกไพ่</span>
+          <span class="btn-ornament right"></span>
+          <div class="btn-shine"></div>
+        </button>
+        <button class="btn-action btn-secondary-action" id="btnSkip">
+          <span class="btn-ornament left"></span>
+          <span class="btn-text">ข้าม</span>
+          <span class="btn-ornament right"></span>
+          <div class="btn-shine"></div>
+        </button>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- ============ MYSTICAL VIGNETTE ============ -->
+  <div class="vignette"></div>
+
+  <script src="main.js"></script>
+</body>
+</html>

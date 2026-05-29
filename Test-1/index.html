@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MAISON — Curated luxury fashion & lifestyle. Discover timeless elegance and modern sophistication in every piece.">
+  <title>MAISON — Luxury Fashion & Lifestyle</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============ NAVBAR ============ -->
+<nav class="navbar" id="navbar">
+  <div class="container">
+    <a href="#" class="nav-logo">MAISON<span>.</span></a>
+    <div class="nav-links" id="navLinks">
+      <a href="#collections">Collections</a>
+      <a href="#products">Shop</a>
+      <a href="#editorial">Editorial</a>
+      <a href="#about">About</a>
+      <a href="#contact" class="btn btn-outline" style="padding:.6rem 1.4rem">Contact</a>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<section class="hero container" id="hero">
+  <div class="hero-content reveal-left">
+    <p class="hero-label">Summer Collection 2026</p>
+    <h1 class="hero-title">Redefine<br>Your <em>Style</em></h1>
+    <p class="hero-desc">Where timeless craftsmanship meets contemporary design. Each piece tells a story of elegance, sophistication, and effortless beauty.</p>
+    <div class="hero-actions">
+      <a href="#products" class="btn btn-primary"><span>Explore Collection</span></a>
+      <a href="#editorial" class="btn btn-outline">Our Story →</a>
+    </div>
+  </div>
+  <div class="hero-image reveal-right">
+    <img src="images/hero.png" alt="Fashion model wearing luxury beige blazer" width="600" height="750">
+  </div>
+  <div class="hero-scroll">
+    <span>Scroll</span>
+    <div class="line"></div>
+  </div>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee">
+  <div class="marquee-track">
+    <span>Timeless Elegance</span><span>Modern Luxury</span><span>Artisan Crafted</span><span>Sustainable Fashion</span><span>Premium Quality</span><span>Curated Style</span>
+    <span>Timeless Elegance</span><span>Modern Luxury</span><span>Artisan Crafted</span><span>Sustainable Fashion</span><span>Premium Quality</span><span>Curated Style</span>
+  </div>
+</div>
+
+<!-- ============ CATEGORIES ============ -->
+<section class="section-padding" id="collections">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="section-label">Curated For You</p>
+      <h2 class="section-title">Shop by Category</h2>
+      <p class="section-subtitle">Discover our carefully curated collections, designed to complement every facet of your lifestyle.</p>
+    </div>
+    <div class="categories-grid">
+      <div class="category-card reveal" style="transition-delay:.1s">
+        <img src="images/hero.png" alt="Apparel collection">
+        <div class="category-card-overlay">
+          <h3>Apparel</h3>
+          <p>48 Pieces</p>
+          <div class="card-arrow">→</div>
+        </div>
+      </div>
+      <div class="category-card reveal" style="transition-delay:.25s">
+        <img src="images/accessories.png" alt="Accessories collection">
+        <div class="category-card-overlay">
+          <h3>Accessories</h3>
+          <p>36 Pieces</p>
+          <div class="card-arrow">→</div>
+        </div>
+      </div>
+      <div class="category-card reveal" style="transition-delay:.4s">
+        <img src="images/lifestyle.png" alt="Lifestyle collection">
+        <div class="category-card-overlay">
+          <h3>Lifestyle</h3>
+          <p>24 Pieces</p>
+          <div class="card-arrow">→</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRODUCTS ============ -->
+<section class="section-padding" id="products" style="background:var(--clr-bg-alt)">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="section-label">New Arrivals</p>
+      <h2 class="section-title">Bestsellers</h2>
+      <p class="section-subtitle">Our most coveted pieces — handpicked for the discerning eye.</p>
+    </div>
+    <div class="products-grid">
+      <!-- Product 1 -->
+      <div class="product-card reveal" style="transition-delay:.1s">
+        <div class="product-img-wrap">
+          <img src="images/product-1.png" alt="Cashmere Oversized Sweater">
+          <span class="product-badge">New</span>
+          <span class="product-quick">Quick View</span>
+        </div>
+        <div class="product-info">
+          <p class="product-category">Knitwear</p>
+          <h3 class="product-name">Cashmere Oversized Sweater</h3>
+          <div class="product-price">
+            <span class="current">$385.00</span>
+          </div>
+          <div class="product-colors">
+            <span style="background:#F5F0EB" title="Ivory"></span>
+            <span style="background:#2C2C2C" title="Charcoal"></span>
+            <span style="background:#B8906F" title="Camel"></span>
+          </div>
+        </div>
+      </div>
+      <!-- Product 2 -->
+      <div class="product-card reveal" style="transition-delay:.25s">
+        <div class="product-img-wrap">
+          <img src="images/product-2.png" alt="Tailored Wool Coat">
+          <span class="product-quick">Quick View</span>
+        </div>
+        <div class="product-info">
+          <p class="product-category">Outerwear</p>
+          <h3 class="product-name">Tailored Wool Coat</h3>
+          <div class="product-price">
+            <span class="current">$720.00</span>
+            <span class="original">$890.00</span>
+          </div>
+          <div class="product-colors">
+            <span style="background:#3A3A3A" title="Charcoal"></span>
+            <span style="background:#8B7355" title="Tobacco"></span>
+          </div>
+        </div>
+      </div>
+      <!-- Product 3 -->
+      <div class="product-card reveal" style="transition-delay:.4s">
+        <div class="product-img-wrap">
+          <img src="images/product-3.png" alt="Leather Ankle Boots">
+          <span class="product-badge">Popular</span>
+          <span class="product-quick">Quick View</span>
+        </div>
+        <div class="product-info">
+          <p class="product-category">Footwear</p>
+          <h3 class="product-name">Leather Ankle Boots</h3>
+          <div class="product-price">
+            <span class="current">$495.00</span>
+          </div>
+          <div class="product-colors">
+            <span style="background:#4A3728" title="Espresso"></span>
+            <span style="background:#1A1A1A" title="Black"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EDITORIAL ============ -->
+<section id="editorial">
+  <div class="editorial">
+    <div class="editorial-image reveal-left">
+      <img src="images/collection.png" alt="Editorial fashion photo" loading="lazy">
+    </div>
+    <div class="editorial-content reveal-right">
+      <p class="section-label">The Vision</p>
+      <h2>Crafted with<br>Intention & <em style="font-family:var(--ff-accent);font-style:italic;color:var(--clr-accent)">Purpose</em></h2>
+      <p>Every MAISON piece begins as a sketch inspired by architecture, nature, and the rhythm of modern life. We source only the finest materials — Italian leathers, Japanese silks, Scottish cashmere — and work with master artisans who share our obsession with detail.</p>
+      <p>This is not fast fashion. This is fashion that lasts.</p>
+      <a href="#" class="btn btn-primary"><span>Discover More</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section class="testimonials" id="about">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="section-label">Testimonials</p>
+      <h2 class="section-title">What Our Clients Say</h2>
+      <p class="section-subtitle">Join thousands who have discovered the MAISON difference.</p>
+    </div>
+  </div>
+  <div class="testimonial-slider">
+    <div class="testimonial-card">
+      <div class="testimonial-stars">★★★★★</div>
+      <p class="testimonial-text">"The quality is exceptional. Every piece I own from MAISON has become a staple in my wardrobe. The attention to detail is unlike anything else."</p>
+      <div class="testimonial-author">
+        <div class="testimonial-avatar">SL</div>
+        <div class="testimonial-meta"><strong>Sophia Laurent</strong><span>Verified Buyer</span></div>
+      </div>
+    </div>
+    <div class="testimonial-card">
+      <div class="testimonial-stars">★★★★★</div>
+      <p class="testimonial-text">"I've never felt more confident. MAISON understands that luxury isn't about logos — it's about how a piece makes you feel."</p>
+      <div class="testimonial-author">
+        <div class="testimonial-avatar">AK</div>
+        <div class="testimonial-meta"><strong>Aisha Kamari</strong><span>Verified Buyer</span></div>
+      </div>
+    </div>
+    <div class="testimonial-card">
+      <div class="testimonial-stars">★★★★★</div>
+      <p class="testimonial-text">"Finally, a brand that delivers on its promise. The cashmere sweater is the softest thing I've ever worn. Worth every penny."</p>
+      <div class="testimonial-author">
+        <div class="testimonial-avatar">JM</div>
+        <div class="testimonial-meta"><strong>James Mitchell</strong><span>Verified Buyer</span></div>
+      </div>
+    </div>
+    <div class="testimonial-card">
+      <div class="testimonial-stars">★★★★★</div>
+      <p class="testimonial-text">"Sustainable, ethical, and incredibly stylish. MAISON proves that conscious fashion can be luxurious."</p>
+      <div class="testimonial-author">
+        <div class="testimonial-avatar">EC</div>
+        <div class="testimonial-meta"><strong>Elena Chen</strong><span>Verified Buyer</span></div>
+      </div>
+    </div>
+    <div class="testimonial-card">
+      <div class="testimonial-stars">★★★★★</div>
+      <p class="testimonial-text">"The tailored wool coat is a masterpiece. Three winters later, it still looks brand new. Investment dressing at its finest."</p>
+      <div class="testimonial-author">
+        <div class="testimonial-avatar">RP</div>
+        <div class="testimonial-meta"><strong>Robert Park</strong><span>Verified Buyer</span></div>
+      </div>
+    </div>
+    <!-- duplicate for infinite scroll -->
+    <div class="testimonial-card">
+      <div class="testimonial-stars">★★★★★</div>
+      <p class="testimonial-text">"The quality is exceptional. Every piece I own from MAISON has become a staple in my wardrobe. The attention to detail is unlike anything else."</p>
+      <div class="testimonial-author">
+        <div class="testimonial-avatar">SL</div>
+        <div class="testimonial-meta"><strong>Sophia Laurent</strong><span>Verified Buyer</span></div>
+      </div>
+    </div>
+    <div class="testimonial-card">
+      <div class="testimonial-stars">★★★★★</div>
+      <p class="testimonial-text">"I've never felt more confident. MAISON understands that luxury isn't about logos — it's about how a piece makes you feel."</p>
+      <div class="testimonial-author">
+        <div class="testimonial-avatar">AK</div>
+        <div class="testimonial-meta"><strong>Aisha Kamari</strong><span>Verified Buyer</span></div>
+      </div>
+    </div>
+    <div class="testimonial-card">
+      <div class="testimonial-stars">★★★★★</div>
+      <p class="testimonial-text">"Finally, a brand that delivers on its promise. The cashmere sweater is the softest thing I've ever worn. Worth every penny."</p>
+      <div class="testimonial-author">
+        <div class="testimonial-avatar">JM</div>
+        <div class="testimonial-meta"><strong>James Mitchell</strong><span>Verified Buyer</span></div>
+      </div>
+    </div>
+    <div class="testimonial-card">
+      <div class="testimonial-stars">★★★★★</div>
+      <p class="testimonial-text">"Sustainable, ethical, and incredibly stylish. MAISON proves that conscious fashion can be luxurious."</p>
+      <div class="testimonial-author">
+        <div class="testimonial-avatar">EC</div>
+        <div class="testimonial-meta"><strong>Elena Chen</strong><span>Verified Buyer</span></div>
+      </div>
+    </div>
+    <div class="testimonial-card">
+      <div class="testimonial-stars">★★★★★</div>
+      <p class="testimonial-text">"The tailored wool coat is a masterpiece. Three winters later, it still looks brand new. Investment dressing at its finest."</p>
+      <div class="testimonial-author">
+        <div class="testimonial-avatar">RP</div>
+        <div class="testimonial-meta"><strong>Robert Park</strong><span>Verified Buyer</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FEATURES ============ -->
+<section class="section-padding">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="section-label">Why MAISON</p>
+      <h2 class="section-title">The MAISON Promise</h2>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card reveal" style="transition-delay:.1s">
+        <div class="feature-icon">✦</div>
+        <h3>Premium Materials</h3>
+        <p>Sourced from the world's finest mills and tanneries for unrivaled quality.</p>
+      </div>
+      <div class="feature-card reveal" style="transition-delay:.2s">
+        <div class="feature-icon">◎</div>
+        <h3>Artisan Crafted</h3>
+        <p>Each piece is handcrafted by skilled artisans with generations of expertise.</p>
+      </div>
+      <div class="feature-card reveal" style="transition-delay:.3s">
+        <div class="feature-icon">♻</div>
+        <h3>Sustainable</h3>
+        <p>Committed to ethical production and environmentally conscious practices.</p>
+      </div>
+      <div class="feature-card reveal" style="transition-delay:.4s">
+        <div class="feature-icon">✈</div>
+        <h3>Global Shipping</h3>
+        <p>Complimentary worldwide delivery with premium packaging experience.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ NEWSLETTER ============ -->
+<section class="newsletter" id="contact">
+  <div class="container">
+    <div class="newsletter-inner reveal">
+      <div class="newsletter-text">
+        <h2>Stay in the Loop</h2>
+        <p>Subscribe for exclusive access to new arrivals, private sales, and style insights.</p>
+      </div>
+      <form class="newsletter-form" onsubmit="event.preventDefault();this.querySelector('button').textContent='Subscribed ✓'">
+        <input type="email" placeholder="Your email address" required aria-label="Email address">
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="nav-logo">MAISON<span>.</span></a>
+        <p>Where timeless craftsmanship meets contemporary design. Elevating everyday moments through considered fashion.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="Pinterest">PI</a>
+          <a href="#" aria-label="Twitter">TW</a>
+          <a href="#" aria-label="Facebook">FB</a>
+        </div>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="#">New Arrivals</a></li>
+          <li><a href="#">Bestsellers</a></li>
+          <li><a href="#">Apparel</a></li>
+          <li><a href="#">Accessories</a></li>
+          <li><a href="#">Footwear</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">Our Story</a></li>
+          <li><a href="#">Sustainability</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Press</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <ul>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">Shipping & Returns</a></li>
+          <li><a href="#">Size Guide</a></li>
+          <li><a href="#">FAQ</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 MAISON. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
